@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rufo dela Cruz Integrated School</title>
+    <!-- FIX: Corrected broken font URL (had an extra " inside the URL) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <!-- FIX: nav-brand href/onclick -->
+        <a class="nav-brand" href="javascript:void(0)" onclick="showSection('home')">
+            <img src="Images/Rufo New Logo.png" class="nav-logo" alt="School Logo">
+            <div class="nav-title-wrap">
+                <span class="nav-title-main">Rufo dela Cruz Integrated School</span>
+                <span class="nav-title-sub">DepEd – Excellence in Education</span>
+            </div>
+        </a>
+        <!-- FIX: id was "navlinks" but JS references "navLinks" -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+            <li><a href="javascript:void(0)" onclick="showSection('about')">About Us</a></li>
+            <li><a href="javascript:void(0)" onclick="showSection('faculty')">Faculty &amp; Staff</a></li>
+            <li><a href="javascript:void(0)" onclick="showSection('opcrf')">OPCRF</a></li>
+            <li><a href="javascript:void(0)" onclick="showSection('data')">School Data</a></li>
+            <li><a href="javascript:void(0)" onclick="showSection('news')">News</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" onclick="toggleNav()">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ========================================================
+         HOME
+    ========================================================= -->
+    <section id="home" class="active">
+
+        <!-- Hero Banner -->
+        <!-- FIX: hero elements were scattered outside the hero-section div -->
+        <div class="hero-section">
+            <div class="hero-badge">DepEd – Lanao del Norte Division</div>
+            <h1 class="hero-title">Rufo dela Cruz Integrated School</h1>
+            <p class="hero-sub">Nurturing minds, building character, and shaping the future — where every learner matters and every achievement counts.</p>
+            <div class="hero-btns">
+                <a class="btn btn-primary" href="javascript:void(0)" onclick="showSection('about')">Discover Our School</a>
+                <a class="btn btn-outline" href="javascript:void(0)" onclick="showSection('news')">Latest News</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-num">1,305</div>
+                    <div class="hero-stat-label">Enrolled Learners</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num">50+</div>
+                    <div class="hero-stat-label">Teaching Staff</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num">30+</div>
+                    <div class="hero-stat-label">Classrooms</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-num">SY 2025–2026</div>
+                    <div class="hero-stat-label">Current School Year</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="quick-links-section">
+            <div class="container">
+                <!-- FIX: data-card was incorrectly nested inside quick-links-grid -->
+                <div class="quick-links-grid">
+                    <div class="quick-link-card" onclick="showSection('about')">
+                        <div class="quick-link-icon">📋</div>
+                        <div class="quick-link-title">About Us</div>
+                        <div class="quick-link-sub">Vision, Mission &amp; Goals</div>
+                    </div>
+                    <div class="quick-link-card" onclick="showSection('faculty')">
+                        <div class="quick-link-icon">🧑‍🏫</div>
+                        <div class="quick-link-title">Faculty &amp; Staff</div>
+                        <div class="quick-link-sub">Our dedicated educators</div>
+                    </div>
+                    <div class="quick-link-card" onclick="showSection('opcrf')">
+                        <div class="quick-link-icon">📊</div>
+                        <div class="quick-link-title">OPCRF</div>
+                        <div class="quick-link-sub">Performance Targets</div>
+                    </div>
+                    <div class="quick-link-card" onclick="showSection('data')">
+                        <div class="quick-link-icon">📈</div>
+                        <div class="quick-link-title">School Data</div>
+                        <div class="quick-link-sub">Enrollment, Results, RUQA &amp; Statistics</div>
+                    </div>
+                    <div class="quick-link-card" onclick="showSection('news')">
+                        <div class="quick-link-icon">📰</div>
+                        <div class="quick-link-title">Announcements</div>
+                        <div class="quick-link-sub">Latest Updates</div>
+                    </div>
+                </div>
+
+                <!-- Quick Access Card (moved out of the grid) -->
+                <div class="data-card quick-access-card">
+                    <h3>🔗 Quick Access Links</h3>
+                    <div class="data-row">
+                        <span class="data-row-label">CMSS Portal</span>
+                        <span class="data-row-val">
+                            <a href="https://sites.google.com/deped.gov.ph/rufodelacruzintegratedschool/school-datas/cmss" target="_blank" class="data-link">Open CMSS</a>
+                        </span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-row-label">Examinations (RUQA)</span>
+                        <span class="data-row-val">
+                            <a href="https://sites.google.com/deped.gov.ph/rufodelacruzintegratedschool/school-datas/ruqa" target="_blank" class="data-link">Open RUQA</a>
+                        </span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-row-label">MPS Examination Results</span>
+                        <span class="data-row-val">
+                            <a href="https://sites.google.com/deped.gov.ph/rufodelacruzintegratedschool/school-datas/mps" target="_blank" class="data-link">View MPS</a>
+                        </span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-row-label">Consolidated MPS</span>
+                        <span class="data-row-val">
+                            <a href="https://docs.google.com/spreadsheets/d/1wB8M4_OAqEfrLCIIJBhJyBsYTcNau-b7ETgp5i3393E/edit?usp=sharing" target="_blank" class="data-link">View Consolidated MPS</a>
+                        </span>
+                    </div>
+                    <div class="data-row">
+                        <span class="data-row-label">SF 10 (Learners Permanent Records)</span>
+                        <span class="data-row-val">
+                            <a href="https://drive.google.com/drive/folders/1g52fJotmFiU0M8tkwZaomwzuLSZroieR?usp=sharing" target="_blank" class="data-link">Open SF10</a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Announcement Ticker -->
+        <div class="announcement-ticker">
+            📢&nbsp; <strong>IMPORTANT:</strong> Enrollment for SY 2026–2027 is now OPEN. Please visit the school registrar's office for requirements.
+            &nbsp;|&nbsp; 🗓️&nbsp; School Year officially starts on June 8, 2026.
+        </div>
+
+        <!-- Footer (rendered via template) -->
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         ABOUT US
+    ========================================================= -->
+    <section id="about">
+        <div class="page-hero">
+            <div class="breadcrumb">Home / About Us</div>
+            <h1>About Our School</h1>
+            <p>Learn about our history, values, and commitment to quality education</p>
+        </div>
+
+        <div class="container section-content">
+
+            <!-- FIX: about-grid now properly uses both columns (image left, text right) -->
+            <div class="about-grid reveal">
+                <div class="about-img-wrap">
+                    <img src="Images/RCIS.png" class="about-img" alt="Rufo dela Cruz Integrated School">
+                    <div class="about-tag">Founded in 1922</div>
+                </div>
+                <div class="about-text">
+                    <div class="section-label">Who We Are</div>
+                    <h2 class="section-title">A Legacy of Learning &amp; Excellence</h2>
+                    <p class="section-text">Rufo dela Cruz Integrated School is a public educational institution under the Department of Education (DepEd) dedicated to delivering quality basic education to the community. Serving both elementary and secondary learners, the school stands as a pillar of learning, hope, and opportunity.</p>
+                    <p class="section-text">Named after an esteemed community figure, the school has grown into a complete integrated school offering Kindergarten through Grade 12, embracing the K to 12 Basic Education Program and preparing students for higher education, employment, and lifelong learning.</p>
+                    <div class="about-stat-row">
+                        <div>
+                            <div class="about-stat-num">1,305</div>
+                            <div class="about-stat-label">Total Enrollment</div>
+                        </div>
+                        <div>
+                            <div class="about-stat-num">50+</div>
+                            <div class="about-stat-label">Faculty &amp; Staff</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision / Mission / Core Values -->
+            <div class="vmg-cards reveal">
+                <div class="vmg-card">
+                    <div class="vmg-card-icon">🎯</div>
+                    <h3>Our Vision</h3>
+                    <p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
+                </div>
+                <div class="vmg-card">
+                    <div class="vmg-card-icon">📚</div>
+                    <h3>Our Mission</h3>
+                    <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</p>
+                </div>
+                <div class="vmg-card">
+                    <div class="vmg-card-icon">⭐</div>
+                    <h3>Core Values</h3>
+                    <p>Guided by Maka-Diyos, Maka-tao, Makakalikasan, at Makabansa — instilling love of God, respect for others, care for the environment, and pride in being Filipino.</p>
+                </div>
+            </div>
+
+            <!-- School Information Table -->
+            <div class="info-box reveal">
+                <div class="section-label">School Information</div>
+                <h2 class="section-title">Basic Profile</h2>
+                <div class="info-grid">
+                    <div class="data-row"><span class="data-row-label">School Name</span><span class="data-row-val">Rufo dela Cruz Integrated School</span></div>
+                    <div class="data-row"><span class="data-row-label">School ID</span><span class="data-row-val">500430</span></div>
+                    <div class="data-row"><span class="data-row-label">School Type</span><span class="data-row-val">Integrated (Elem + JHS + SHS)</span></div>
+                    <div class="data-row"><span class="data-row-label">Classification</span><span class="data-row-val">Public – DepEd</span></div>
+                    <div class="data-row"><span class="data-row-label">School Head</span><span class="data-row-val">Helen C. Torres</span></div>
+                    <div class="data-row"><span class="data-row-label">Curriculum</span><span class="data-row-val">K to 12 Basic Education</span></div>
+                </div>
+            </div>
+        </div>
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         FACULTY & STAFF
+    ========================================================= -->
+    <section id="faculty">
+        <div class="page-hero">
+            <div class="breadcrumb">Home / Faculty &amp; Staff</div>
+            <h1>Faculty &amp; Staff</h1>
+            <p>Meet the dedicated educators and support staff of Rufo dela Cruz Integrated School</p>
+        </div>
+
+        <div class="container section-content">
+            <!-- Filter Buttons -->
+            <div class="faculty-filter reveal">
+                <button class="filter-btn active" onclick="filterFaculty('all', this)">All</button>
+                <button class="filter-btn" onclick="filterFaculty('admin', this)">Administration</button>
+                <button class="filter-btn" onclick="filterFaculty('elementary', this)">Elementary</button>
+                <button class="filter-btn" onclick="filterFaculty('jhs', this)">Junior High School</button>
+                <button class="filter-btn" onclick="filterFaculty('shs', this)">Senior High School</button>
+                <button class="filter-btn" onclick="filterFaculty('support', this)">Support Staff</button>
+            </div>
+        </div>
+
+        <!-- Faculty Grid (outside .container for full-width display) -->
+        <!-- FIX: All data=-dept attributes corrected to data-dept -->
+        <div class="faculty-grid reveal" id="facultyGrid">
+
+            <!-- Administration -->
+            <div class="faculty-card" data-dept="admin">
+                <img src="Images/Staff Photos/Helen.jpeg" class="faculty-avatar" alt="Principal">
+                <div class="faculty-name">Dr. Helen C. Torres, EdD.</div>
+                <div class="faculty-role">School Principal II</div>
+                <div class="faculty-dept">Administration</div>
+            </div>
+
+            <!-- Elementary Department -->
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Amabel.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Amabel D. Gonzales</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Kinder – Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/jean.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Jean A. Lao</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Kinder – Amethyst Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Glomelyn.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Glomelyn A. Diacor</div>
+                <div class="faculty-role">Master Teacher I</div>
+                <div class="faculty-dept">Grade 1 – Santan Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Jocelyn.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Jocelyn S. Estudillo</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 1 – Lirio Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Catherine.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Catherine P. Salvador</div>
+                <div class="faculty-role">Master Teacher I</div>
+                <div class="faculty-dept">Grade 1 – Rose Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Ruth.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Ruth D. Elemios</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 2 – Zinnia Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Denden.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Denden S. Galagnara</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 2 – Camia Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Alnet jane.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Alnet Jane G. Tumampos</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Grade 3 – Cosmos Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Gretchen.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Gretchen Balberos</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 3 – Daisy Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Michelle.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Michelle E. Morales</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Grade 4 – Yakal Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Irene.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Irene C. Bagsican</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 4 – Narra Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Mary Ann.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Mary Ann L. Macion</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Grade 5 – Bonifacio Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Jurry.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Jurry S. Ybañez</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Grade 5 – Rizal Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Jeevilou.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Jeevilou B. Calog</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Grade 6 – Del Pilar Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Lalaine.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Lalaine C. Olavides</div>
+                <div class="faculty-role">Master Teacher I</div>
+                <div class="faculty-dept">Grade 6 – Mabini Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Josephine.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Josephine L. Alguso</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Subject Teacher – Guidance Designate (Elementary)</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/Staff Photos/Encarnacion.jpeg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Encarnacion D. Matchete</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Subject Teacher – Home Economics Incharge</div>
+            </div>
+            <div class="faculty-card" data-dept="elementary">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Jessica.jpg" class="faculty-avatar faculty-avatar--green" alt="Teacher">
+                <div class="faculty-name">Jessica D. Atay</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Subject Teacher</div>
+            </div>
+
+            <!-- Junior High School Department -->
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/marilyn.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Marilyn D. Badlon</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher – Grade 7, Honesty Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Hannah.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Hannah Faye V. Santillan</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher – Grade 7, Obedience Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/KARLA.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Karla Mae D. Babor</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher – Grade 7, Perseverance Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Ed Shaminith.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Ed Shaminith Dela Torre</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Science Teacher – Grade 7, Punctuality Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Resty.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Resty G. Tanoy</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Science Teacher – Grade 8, Faith Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Diana.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Diana Liza G. Baño</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Science Teacher – Grade 8, Love Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Jelly.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Jelly Mae P. Belnas</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">MAPEH Teacher – Grade 8, Hope Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Jezreil.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Jezreil G. Garcesa</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher – Grade 8, Peace Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Mishel.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Mishell Y. Daño</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">English Teacher – Grade 9, Charity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Roxanne.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Roxanne C. Labrador</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">ARPAN Teacher – Grade 9, Justice Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Wizly Von.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Wizly Von L. Tanduyan</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">ARPAN Teacher – Grade 9, Humility Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Sheena Liza.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Sheena Liza T. Yanong</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher – Grade 9, Unity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Mitchelle.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Mitchelle A. Rabor</div>
+                <div class="faculty-role">Teacher III</div>
+                <div class="faculty-dept">Science Teacher – Grade 10, Empathy Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Jovy.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Jovy M. Albete</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">English Teacher – Grade 10, Dignity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/jen.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Marilyn D. Badlon</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">English Teacher – Grade 10, Integrity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Renelyn.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Renelyn Pansipansi</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">English Teacher – Grade 10, Courage Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Danielle.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Danielle Rose B. Ragpala</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Science Teacher, Guidance Counselor Designate, ICT Coordinator</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Vengie.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Vengie P. Paman</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">TLE Teacher, ICT Room Incharge</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Tristan.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Tristan Omar D. Macas</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Math Teacher, DRRM Coordinator</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Nor.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Noraima D. Macaringcar</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Math Teacher</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Joybel.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Joybel Rose B. Rafols</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">ARPAN Teacher, OHSP Coordinator – JHS</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/Staff Photos/Isah.jpeg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Isah Mae C. Mondares</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">MAPEH Teacher, OHSP Coordinator – SHS</div>
+            </div>
+            <div class="faculty-card" data-dept="jhs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Ivy.jpg" class="faculty-avatar faculty-avatar--blue" alt="Teacher">
+                <div class="faculty-name">Ivy Lynette Sayson</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Science Teacher</div>
+            </div>
+
+            <!-- Senior High School Department -->
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Lovely Care.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Lovely Care Baclaya</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Math Teacher – Grade 11, Fortitude Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Eunice.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Eunice Baldosa</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">Filipino Teacher – Grade 11, Freedom Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Jannica.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Jannica D. Arias</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">English Teacher – Grade 11, Wisdom Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Rezyl.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Rezyl R. Mallorca</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Research Teacher – Grade 12, Liberty Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Helen.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Helen Golez</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Math Teacher – Grade 12, Sagacity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Estela.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Estela A. Pactol</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Filipino Teacher – Grade 12, Acuity Adviser</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="" alt="Teacher" class="faculty-avatar faculty-avatar--orange">
+                <div class="faculty-name">Khalid D. Daud</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Social Science Teacher</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="" alt="Teacher" class="faculty-avatar faculty-avatar--orange">
+                <div class="faculty-name">Nhorohuda Lucman</div>
+                <div class="faculty-role">Teacher II</div>
+                <div class="faculty-dept">Social Science Teacher, Library Incharge</div>
+            </div>
+            <div class="faculty-card" data-dept="shs">
+                <img src="Images/FACULTY AND STAFF-20260318T130245Z-3-001/FACULTY AND STAFF/Marga.jpg" class="faculty-avatar faculty-avatar--orange" alt="Teacher">
+                <div class="faculty-name">Margie Benemirito</div>
+                <div class="faculty-role">Teacher I</div>
+                <div class="faculty-dept">MAPEH Teacher, Drum and Lyre Coordinator</div>
+            </div>
+
+            <!-- Support Staff -->
+            <div class="faculty-card" data-dept="support">
+                <img src="Images/Staff Photos/Princess.jpeg" class="faculty-avatar faculty-avatar--gray" alt="Support Staff">
+                <div class="faculty-name">Princess Aslimah D. Cayongcat</div>
+                <div class="faculty-role">Bookkeeper III</div>
+                <div class="faculty-dept">Support Services</div>
+            </div>
+            <div class="faculty-card" data-dept="support">
+                <img src="Images/Staff Photos/Olive.jpeg" class="faculty-avatar faculty-avatar--gray" alt="Support Staff">
+                <div class="faculty-name">Olive D. Acuram</div>
+                <div class="faculty-role">Disbursing Officer</div>
+                <div class="faculty-dept">Support Services</div>
+            </div>
+            <div class="faculty-card" data-dept="support">
+                <img src="" alt="Support Staff" class="faculty-avatar faculty-avatar--gray">
+                <div class="faculty-name">Julius Angay</div>
+                <div class="faculty-role">Administrative Officer II</div>
+                <div class="faculty-dept">Support Services</div>
+            </div>
+            <div class="faculty-card" data-dept="support">
+                <img src="" alt="Support Staff" class="faculty-avatar faculty-avatar--gray">
+                <div class="faculty-name">Godofredo Pungtod</div>
+                <div class="faculty-role">Administrative Aide</div>
+                <div class="faculty-dept">Support Services</div>
+            </div>
+            <div class="faculty-card" data-dept="support">
+                <img src="" alt="Support Staff" class="faculty-avatar faculty-avatar--gray">
+                <div class="faculty-name">Ronnie Tan-awon</div>
+                <div class="faculty-role">Administrative Aide</div>
+                <div class="faculty-dept">Support Services</div>
+            </div>
+        </div>
+
+        <div class="container">
+            <p class="reveal note-italic">
+                * Faculty and staff information is based on official school records. Please update with current personnel data as needed.
+            </p>
+        </div>
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         OPCRF
+    ========================================================= -->
+    <section id="opcrf">
+        <div class="page-hero">
+            <div class="breadcrumb">Home / OPCRF</div>
+            <h1>OPCRF</h1>
+            <p>Office Performance Commitment and Review Form – SY 2025–2026</p>
+        </div>
+
+        <!-- FIX: Was "contaier" (typo) — corrected to "container" -->
+        <div class="container section-content">
+
+            <div class="opcrf-intro reveal">
+                <h2>📋 Office Performance Commitment and Review Form</h2>
+                <p>The OPCRF is a tool used to set performance targets aligned with the school's mandate and DepEd's Strategic Directions. It outlines Key Results Areas (KRAs), performance indicators, and targets that guide the school's operational priorities for the school year.</p>
+            </div>
+
+            <!-- KRA 1 -->
+            <div class="reveal">
+                <h3 class="opcrf-kra-title">
+                    <span class="kra-badge kra-badge-gold">KRA 1</span>
+                    Instructional Leadership
+                </h3>
+                <div class="opcrf-table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Performance Indicator</th>
+                                <th>Target</th>
+                                <th>Means of Verification</th>
+                                <th>Weight</th>
+                                <th>Q1 Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Percentage of teachers observed and given feedback</td>
+                                <td>100% of teachers observed at least twice per quarter</td>
+                                <td>Classroom Observation Tool (COT) records</td>
+                                <td>15%</td>
+                                <td><span class="badge badge-green">On Track</span></td>
+                            </tr>
+                            <tr>
+                                <td>LAC Sessions conducted per month</td>
+                                <td>At least 1 per month (minimum 10/year)</td>
+                                <td>LAC Session Documentation</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-green">On Track</span></td>
+                            </tr>
+                            <tr>
+                                <td>School Learning Action Cell (SLAC) participation rate</td>
+                                <td>95% of teaching staff participating</td>
+                                <td>Attendance Sheets, Minutes</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-blue">In Progress</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- KRA 2 -->
+            <!-- FIX: KRA 3 was incorrectly nested inside KRA 2's div -->
+            <div class="reveal">
+                <h3 class="opcrf-kra-title">
+                    <span class="kra-badge kra-badge-blue">KRA 2</span>
+                    Learning Outcomes
+                </h3>
+                <div class="opcrf-table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Performance Indicator</th>
+                                <th>Target</th>
+                                <th>Means of Verification</th>
+                                <th>Weight</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dropout Rate (Elementary)</td>
+                                <td>Reduce to ≤ 0.50%</td>
+                                <td>BEIS data, Dropout Monitoring</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-green">On Track</span></td>
+                            </tr>
+                            <tr>
+                                <td>Dropout Rate (JHS)</td>
+                                <td>Reduce to ≤ 1.00%</td>
+                                <td>BEIS data, Dropout Monitoring</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-yellow">Needs Attention</span></td>
+                            </tr>
+                            <tr>
+                                <td>Completion Rate (Grade 6)</td>
+                                <td>Achieve ≥ 98%</td>
+                                <td>Form 137, Graduation Records</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-blue">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>Completion Rate (Grade 10)</td>
+                                <td>Achieve ≥ 95%</td>
+                                <td>Form 137, Graduation Records</td>
+                                <td>10%</td>
+                                <td><span class="badge badge-blue">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>Mean Percentage Score (MPS) – National Assessment</td>
+                                <td>Increase by at least 5 points from baseline</td>
+                                <td>PHIL-IRI results, NAT results</td>
+                                <td>15%</td>
+                                <td><span class="badge badge-blue">In Progress</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- KRA 3 (now correctly a sibling of KRA 1 and KRA 2) -->
+            <div class="reveal">
+                <h3 class="opcrf-kra-title">
+                    <!-- FIX: kra-badge-navy had navy text on navy bg (invisible); fixed to white text -->
+                    <span class="kra-badge kra-badge-navy">KRA 3</span>
+                    School Management &amp; Governance
+                </h3>
+                <div class="opcrf-table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Performance Indicator</th>
+                                <th>Target</th>
+                                <th>Means of Verification</th>
+                                <th>Weight</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>School Improvement Plan</td>
+                                <td>100% of SIP activities implemented on schedule</td>
+                                <td>SIP Monitoring Form, AIP</td>
+                                <td>5%</td>
+                                <td><span class="badge badge-green">On Track</span></td>
+                            </tr>
+                            <tr>
+                                <td>MOOE utilization rate</td>
+                                <td>100% utilization with proper liquidation</td>
+                                <td>Financial Reports, Liquidation Records</td>
+                                <td>5%</td>
+                                <td><span class="badge badge-blue">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>HPTA/SGC meetings conducted</td>
+                                <td>At least 4 general assembly meetings per year</td>
+                                <td>Minutes of Meeting, Attendance</td>
+                                <td>5%</td>
+                                <td><span class="badge badge-green">On Track</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Legend -->
+            <div class="opcrf-legend reveal">
+                <div class="opcrf-legend-item"><span class="badge badge-green">On Track</span></div>
+                <div class="opcrf-legend-item"><span class="badge badge-blue">In Progress</span></div>
+                <div class="opcrf-legend-item"><span class="badge badge-yellow">Needs Attention</span></div>
+                <div class="opcrf-legend-item"><span class="badge badge-gray">Not Started</span></div>
+            </div>
+
+            <p class="reveal note-italic">
+                * This OPCRF template reflects SY 2025–2026 targets. Actual performance data should be updated by the school head or designated personnel.
+            </p>
+        </div>
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         SCHOOL DATA
+    ========================================================= -->
+    <section id="data">
+        <div class="page-hero">
+            <div class="breadcrumb">Home / School Data</div>
+            <h1>School Data</h1>
+            <p>Enrollment figures, academic performance, and institutional statistics</p>
+        </div>
+
+        <div class="container section-content">
+
+            <!-- KPI Cards -->
+            <div class="data-kpi-row reveal">
+                <div class="kpi-card gold">
+                    <div class="kpi-num">1,305</div>
+                    <div class="kpi-label">Total Enrollment SY 2025–2026</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">554</div>
+                    <div class="kpi-label">Elementary</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">559</div>
+                    <div class="kpi-label">Junior High School</div>
+                </div>
+                <div class="kpi-card navy">
+                    <div class="kpi-num">192</div>
+                    <div class="kpi-label">Senior High School</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">98.2%</div>
+                    <div class="kpi-label">Completion Rate (Elementary)</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-num">95.5%</div>
+                    <div class="kpi-label">Completion Rate (JHS)</div>
+                </div>
+            </div>
+
+            <!-- Data Cards Grid -->
+            <!-- FIX: data-grid and data-cards were not properly wrapped; fixed structure -->
+            <div class="data-grid reveal">
+
+                <!-- Enrollment by Level -->
+                <div class="data-card">
+                    <h3>📊 Enrollment by Grade Level</h3>
+                    <div class="data-row"><span class="data-row-label">Kindergarten</span><span class="data-row-val">55</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 1</span><span class="data-row-val">69</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 2</span><span class="data-row-val">82</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 3</span><span class="data-row-val">90</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 4</span><span class="data-row-val">80</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 5</span><span class="data-row-val">87</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 6</span><span class="data-row-val">91</span></div>
+                    <!-- FIX: data-row--highlight class (double dash) to match CSS -->
+                    <div class="data-row data-row--highlight"><span class="data-row-label">Elementary Total</span><span class="data-row-val data-row-val--gold">554</span></div>
+                </div>
+
+                <!-- JHS + SHS -->
+                <div class="data-card">
+                    <h3>📊 JHS &amp; SHS Enrollment</h3>
+                    <div class="data-row"><span class="data-row-label">Grade 7</span><span class="data-row-val">164</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 8</span><span class="data-row-val">137</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 9</span><span class="data-row-val">122</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 10</span><span class="data-row-val">136</span></div>
+                    <div class="data-row data-row--highlight-blue"><span class="data-row-label">JHS Total</span><span class="data-row-val">559</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 11 (SHS)</span><span class="data-row-val">100</span></div>
+                    <div class="data-row"><span class="data-row-label">Grade 12 (SHS)</span><span class="data-row-val">92</span></div>
+                    <div class="data-row data-row--highlight-navy"><span class="data-row-label">SHS Total</span><span class="data-row-val">192</span></div>
+                </div>
+
+                <!-- SHS Strands -->
+                <div class="data-card">
+                    <h3>🎓 SHS Strands Offered</h3>
+                    <div class="data-row"><span class="data-row-label">General Academic Strand (GAS)</span><span class="data-row-val">128</span></div>
+                    <div class="data-row"><span class="data-row-label">Humanities &amp; Social Sciences (HUMSS)</span><span class="data-row-val">64</span></div>
+                </div>
+
+                <!-- School Facilities -->
+                <div class="data-card">
+                    <h3>🏫 School Facilities</h3>
+                    <div class="data-row"><span class="data-row-label">Classrooms (Elementary)</span><span class="data-row-val">15</span></div>
+                    <div class="data-row"><span class="data-row-label">Classrooms (JHS/SHS)</span><span class="data-row-val">22</span></div>
+                    <div class="data-row"><span class="data-row-label">Science Laboratory</span><span class="data-row-val">None</span></div>
+                    <div class="data-row"><span class="data-row-label">Computer Laboratory</span><span class="data-row-val">1</span></div>
+                    <div class="data-row"><span class="data-row-label">Library</span><span class="data-row-val">1</span></div>
+                    <div class="data-row"><span class="data-row-label">Covered Multi-Purpose Hall</span><span class="data-row-val">1</span></div>
+                    <div class="data-row"><span class="data-row-label">Canteen</span><span class="data-row-val">1</span></div>
+                    <div class="data-row"><span class="data-row-label">Clinic / Health Office</span><span class="data-row-val">1</span></div>
+                </div>
+
+                <!-- Gender Distribution -->
+                <div class="data-card">
+                    <h3>👥 Enrollment by Gender</h3>
+                    <div class="data-row"><span class="data-row-label">Male (Elementary)</span><span class="data-row-val">214</span></div>
+                    <div class="data-row"><span class="data-row-label">Female (Elementary)</span><span class="data-row-val">340</span></div>
+                    <div class="data-row"><span class="data-row-label">Male (JHS)</span><span class="data-row-val">249</span></div>
+                    <div class="data-row"><span class="data-row-label">Female (JHS)</span><span class="data-row-val">310</span></div>
+                    <div class="data-row"><span class="data-row-label">Male (SHS)</span><span class="data-row-val">88</span></div>
+                    <div class="data-row"><span class="data-row-label">Female (SHS)</span><span class="data-row-val">104</span></div>
+                    <div class="data-row data-row--highlight"><span class="data-row-label">Total Male</span><span class="data-row-val">551</span></div>
+                    <div class="data-row"><span class="data-row-label">Total Female</span><span class="data-row-val">754</span></div>
+                </div>
+
+                <!-- Academic Performance -->
+                <div class="data-card">
+                    <h3>📈 Academic Performance Indicators</h3>
+                    <div class="data-row"><span class="data-row-label">Promotion Rate (Elem)</span><span class="data-row-val data-row-val--green">98.5%</span></div>
+                    <div class="data-row"><span class="data-row-label">Promotion Rate (JHS)</span><span class="data-row-val data-row-val--green">96.2%</span></div>
+                    <div class="data-row"><span class="data-row-label">Dropout Rate (Elem)</span><span class="data-row-val data-row-val--blue">0.45%</span></div>
+                    <div class="data-row"><span class="data-row-label">Dropout Rate (JHS)</span><span class="data-row-val data-row-val--blue">1.20%</span></div>
+                    <div class="data-row"><span class="data-row-label">Repetition Rate</span><span class="data-row-val">0.80%</span></div>
+                    <div class="data-row"><span class="data-row-label">Cohort Survival Rate</span><span class="data-row-val data-row-val--green">92.3%</span></div>
+                </div>
+            </div>
+
+            <p class="reveal note-italic" style="text-align:center; margin-top: 2rem;">
+                * Data shown is for SY 2025–2026. Please update with actual school statistics from BEIS and official records.
+            </p>
+        </div>
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         NEWS & ANNOUNCEMENTS
+    ========================================================= -->
+    <section id="news">
+        <div class="page-hero">
+            <div class="breadcrumb">Home / News &amp; Announcements</div>
+            <h1>News &amp; Announcements</h1>
+            <p>Stay updated with the latest news, events, and official announcements</p>
+        </div>
+
+        <div class="container section-content">
+
+            <!-- Alert Banner -->
+            <div class="announce-strip reveal">
+                📢 <div><strong>URGENT:</strong> School Enrollment for SY 2026–2027 is now OPEN. Please coordinate with the Registrar's Office for schedule and requirements.</div>
+            </div>
+
+            <!-- Featured News -->
+            <!-- FIX: unclosed div, img was not inside a news-featured card wrapper -->
+            <div class="news-featured reveal">
+                <img src="Images/RCIS.png" class="news-card-img news-card-img--tall" alt="School">
+                <div class="news-card-body">
+                    <div class="news-cat">📌 Official Announcements</div>
+                    <div class="news-card-title">Enrollment for School Year 2026–2027 is Now Open!</div>
+                    <div class="news-card-excerpt">The school officially opens its enrollment for the incoming school year. All returning and new learners from Kindergarten to Grade 12 are welcome. Requirements include PSA Birth Certificate, Form 138 (Report Card), and Good Moral Certification for transferees.</div>
+                    <div class="news-card-meta">🗓️ April 6, 2026 &nbsp;&nbsp; 📂 Enrollment</div>
+                </div>
+            </div>
+
+            <!-- Recent News List -->
+            <!-- FIX: news-list-items were outside the news-list wrapper -->
+            <div class="news-list reveal">
+                <div class="news-list-item">
+                    <div class="news-list-icon">🎓</div>
+                    <div class="news-list-body">
+                        <h4>Graduation Ceremony SY 2025–2026</h4>
+                        <p>Congratulations to all graduates! Ceremony scheduled for March 30, 2026.</p>
+                        <div class="news-list-date">March 20, 2026</div>
+                    </div>
+                </div>
+                <div class="news-list-item">
+                    <div class="news-list-icon">📝</div>
+                    <div class="news-list-body">
+                        <h4>4th Quarter Examination Schedule Released</h4>
+                        <p>The 4th Quarter Examinations will be held on March 10–14, 2026.</p>
+                        <div class="news-list-date">March 5, 2026</div>
+                    </div>
+                </div>
+                <div class="news-list-item">
+                    <div class="news-list-icon">🏆</div>
+                    <div class="news-list-body">
+                        <h4>Grade 12 Students Completed Work Immersion</h4>
+                        <p>Our Grade 12 students completed their 10-day Work Immersion from February 16 to March 2, 2026.</p>
+                        <div class="news-list-date">March 3, 2026</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- All Announcements -->
+            <div class="reveal">
+                <h2 class="announcements-heading">All Announcements</h2>
+                <div class="news-list">
+                    <div class="news-list-item">
+                        <div class="news-list-icon news-list-icon--gold">📋</div>
+                        <div class="news-list-body">
+                            <h4>DepEd Memo: Submission of End-of-Year Reports</h4>
+                            <p>All subject teachers and advisers are reminded to submit their end-of-year performance reports not later than April 1, 2026.</p>
+                            <div class="news-list-date">March 30, 2026 &nbsp;&nbsp; <span class="badge badge-yellow">Memo</span></div>
+                        </div>
+                    </div>
+                    <div class="news-list-item">
+                        <div class="news-list-icon news-list-icon--gold">📢</div>
+                        <div class="news-list-body">
+                            <h4>Parent-Teacher Conference – Final Quarter</h4>
+                            <p>Parents and guardians are invited to attend the final quarter PTC on March 25, 2026 from 3:00 PM to 4:00 PM (deliberation of honors).</p>
+                            <div class="news-list-date">March 18, 2026 &nbsp;&nbsp; <span class="badge badge-blue">Event</span></div>
+                        </div>
+                    </div>
+                    <div class="news-list-item">
+                        <div class="news-list-icon news-list-icon--gold">🌲</div>
+                        <div class="news-list-body">
+                            <h4>Brigada Eskwela 2026 – Save the Date</h4>
+                            <p>Brigada Eskwela 2026 is scheduled for May 19–23, 2026. All parents, alumni, and community volunteers are encouraged to participate.</p>
+                            <div class="news-list-date">March 1, 2026 &nbsp;&nbsp; <span class="badge badge-yellow">Upcoming</span></div>
+                        </div>
+                    </div>
+                    <div class="news-list-item">
+                        <div class="news-list-icon news-list-icon--gold">📱</div>
+                        <div class="news-list-body">
+                            <h4>Official School Facebook Page Now Active</h4>
+                            <p>Follow our official Facebook Page for real-time updates, announcements, and school activities.
+                               <a href="https://www.facebook.com/rc500430IS" target="_blank" class="data-link">Visit our page →</a>
+                            </p>
+                            <div class="news-list-date">March 18, 2026 &nbsp;&nbsp; <span class="badge badge-blue">Event</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footerBlock></footerBlock>
+    </section>
+
+    <!-- ========================================================
+         FOOTER TEMPLATE
+         FIX: was "</templ" — unclosed tag
+    ========================================================= -->
+    <template id="footerTemplate">
+        <footer>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="Images/Staff Photos/Rufo New Logo.png" class="nav-logo" alt="School Logo">
+                    <div class="footer-brand-name">Rufo dela Cruz Integrated School</div>
+                    <p>Committed to quality, equitable, and complete basic education for every Tubodnon and nearby-municipalities learner — shaping tomorrow's leaders today.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" onclick="showSection('home')">Home</a></li>
+                        <li><a href="#" onclick="showSection('about')">About Us</a></li>
+                        <li><a href="#" onclick="showSection('faculty')">Faculty &amp; Staff</a></li>
+                        <li><a href="#" onclick="showSection('opcrf')">OPCRF</a></li>
+                        <li><a href="#" onclick="showSection('data')">School Data</a></li>
+                        <li><a href="#" onclick="showSection('news')">News</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>DepEd Links</h4>
+                    <ul>
+                        <li><a href="https://www.deped.gov.ph" target="_blank">DepEd Central</a></li>
+                        <li><a href="https://r10.deped.gov.ph/" target="_blank">DepEd Regional Office</a></li>
+                        <li><a href="https://depedldn.com/" target="_blank">Division Office</a></li>
+                        <li><a href="https://training.deped.gov.ph/course/index.php?categoryid=49" target="_blank">DepEd Commons</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="#">📌 Purok 1, Poblacion, Tubod, Lanao del Norte</a></li>
+                        <li><a href="#">☎️ +63 926 958 2097</a></li>
+                        <li><a href="#">📧 500430@r10.deped.gov.ph</a></li>
+                        <li><a href="https://lrmds.deped.gov.ph/" target="_blank">🌐 DepEd Portal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>© 2026 Rufo dela Cruz Integrated School – Department of Education. All rights reserved.</div>
+                <div>Powered by DepEd K–12 Web Platform</div>
+            </div>
+        </footer>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
